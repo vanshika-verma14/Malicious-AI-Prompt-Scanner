@@ -1,0 +1,6 @@
+# Lightweight requirements exclusively for the Streamlit Dashboard
+streamlit
+requests
+pandas
+plotly
+altair
