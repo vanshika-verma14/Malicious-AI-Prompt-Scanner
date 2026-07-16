@@ -1,11 +1,4 @@
----
-title: MAPS API
-emoji: 🛡️
-colorFrom: blue
-colorTo: indigo
-sdk: docker
-pinned: false
----
+
 
 # MAPS Shield - Malicious AI Prompt Scanner
 
